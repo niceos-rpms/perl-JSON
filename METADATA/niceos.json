@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-json:perl-json:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl >= 5.28.0"
+    ],
+    "Provides": [
+      "perl(JSON::backportPP::Boolean)"
+    ],
+    "Requires": [
+      "perl >= 5.28.0"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-JSON@4.10-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a7cc7c76f046ac9ac812ec55bc8c05c78b0b41c4746b4bcc5489382be038aa41",
+  "metadata_format": 2,
+  "package_dir": "perl-JSON",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-JSON.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "JSON-4.10.tar.gz",
+        "gost12": "0c8de381111dd79e74d27c6d114fd618ef7382c74df9d715992d2ff85c800376",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "JSON-4.10.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
+        "sha256": "df8b5143d9a7de99c47b55f1a170bd1f69f711935c186a6dc0ab56dd05758e35",
+        "size": 94342,
+        "token": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
+        "wanted": "JSON-4.10.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.10-1",
+    "gost12": "9e069b70badf06e273ccd22c26fe400dac6e3fd2f4522601be89a247c6752c3d",
+    "license": "Artistic-1.0 AND GPL-1.0-or-later",
+    "name_tag": "perl-JSON",
+    "preprocessed_sha256": "dbe777d55c93eeaa59459a4f851889152f4e9e03639e871abc81f52d3499026c",
+    "release": "1",
+    "sha256": "2ef04d8229fc4d5bcbf28fa1ab0099d35f13072b3d0ace473efe8afcdae657d1",
+    "summary": "The perl-JSON package provides a module for working with JSON data in Perl",
+    "url": "https://metacpan.org/pod/JSON",
+    "version": "4.10"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

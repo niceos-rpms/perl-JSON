@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/JSON"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0 AND GPL-1.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-JSON",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-JSON"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.10-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2ef04d8229fc4d5bcbf28fa1ab0099d35f13072b3d0ace473efe8afcdae657d1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a7cc7c76f046ac9ac812ec55bc8c05c78b0b41c4746b4bcc5489382be038aa41"
+        }
+      ],
+      "purl": "pkg:rpm/perl-JSON@4.10-1",
+      "type": "library",
+      "version": "4.10-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df8b5143d9a7de99c47b55f1a170bd1f69f711935c186a6dc0ab56dd05758e35"
+        }
+      ],
+      "name": "JSON-4.10.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "JSON-4.10.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/JSON"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0 AND GPL-1.0-or-later"
+          }
+        }
+      ],
+      "name": "perl-JSON",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-JSON"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.10-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2ef04d8229fc4d5bcbf28fa1ab0099d35f13072b3d0ace473efe8afcdae657d1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a7cc7c76f046ac9ac812ec55bc8c05c78b0b41c4746b4bcc5489382be038aa41"
+        }
+      ],
+      "purl": "pkg:rpm/perl-JSON@4.10-1",
+      "type": "library",
+      "version": "4.10-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

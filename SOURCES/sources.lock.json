@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "JSON-4.10.tar.gz",
+      "gost12": "0c8de381111dd79e74d27c6d114fd618ef7382c74df9d715992d2ff85c800376",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "JSON-4.10.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
+      "sha256": "df8b5143d9a7de99c47b55f1a170bd1f69f711935c186a6dc0ab56dd05758e35",
+      "size": 94342,
+      "token": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.10.tar.gz",
+      "wanted": "JSON-4.10.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-JSON",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.10-1",
+    "name": "perl-JSON",
+    "release": "1",
+    "version": "4.10"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-JSON.spec",
+    "gost12": "9e069b70badf06e273ccd22c26fe400dac6e3fd2f4522601be89a247c6752c3d",
+    "preprocessed_sha256": "dbe777d55c93eeaa59459a4f851889152f4e9e03639e871abc81f52d3499026c",
+    "sha256": "2ef04d8229fc4d5bcbf28fa1ab0099d35f13072b3d0ace473efe8afcdae657d1"
+  }
+}
